@@ -1,0 +1,7 @@
+[
+  {
+    "event_id":"EVT-101",
+    "customer_id":501,
+    "event_type":"checkout_started"
+  }
+]
