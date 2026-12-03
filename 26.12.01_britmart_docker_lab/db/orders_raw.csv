@@ -1,0 +1,1002 @@
+order_id,order_date,customer_id,city,category,status,amount_gbp
+100001,2026-11-27,12446,Leeds,Frozen,refunded,62.55
+100002,2026-11-22,2745,london ,Household,cancelled,7.93
+100003,2026-11-22,12801,Birmingham,Drinks,refunded,61.90
+100004,2026-11-20,5453,Glasgow,Drinks,completed,17.30
+100005,2026-11-28,25331,Manchester,Grocery,completed,59.55
+100006,2026-11-23,4787,Birmingham,Drinks,completed,27.99
+100007,2026-11-21,7733,Leeds,Bakery,completed,unknown
+100008,2026-11-20,12497,Leeds,Household,refunded,12.39
+100009,2026-11-21,38846,Glasgow,Grocery,completed,0.36
+100010,2026-11-22,13976, Leeds,Drinks,completed,42.01
+100011,2026-11-25,1017,Bristol,Drinks,cancelled,6.99
+100012,2026-11-27,14968,Birmingham,Bakery,completed,22.95
+100013,2026-11-28,16724,Birmingham,Household,completed,24.99
+100014,2026-11-26,4508,Leeds,Bakery,refunded,18.06
+100015,2026-11-28,49086,London,Grocery,completed,6.98
+100016,2026-11-26,8624,Manchester,Drinks,completed,12.32
+100017,2026-11-27,2300,London,Household,completed,47.77
+100018,2026-11-24,31604,Manchester,Drinks,completed,unknown
+100019,2026-11-22,48306,Leeds,Drinks,completed,33.38
+100020,2026-11-21,40958,london ,Household,cancelled,64.59
+100021,2026-11-20,47724,Bristol,Household,cancelled,41.76
+100022,2026-11-27,,Manchester,Household,completed,7.54
+100023,2026-11-23,742,Bristol,Drinks,completed,62.29
+100024,2026-11-23,15826,Bristol,Household,completed,20.59
+100025,2026-11-23,13756,Leeds,Bakery,refunded,14.16
+100026,2026-11-25,11085,Manchester,Household,refunded,50.48
+100027,2026-11-24,46942, Leeds,Drinks,completed,22.76
+100028,2026-11-20,42552,London,Bakery,refunded,46.14
+100029,2026-11-27,41234,Manchester,Household,completed,16.72
+100030,2026-11-28,706, Leeds,Frozen,completed,13.44
+100031,2026-11-22,49559,Leeds,Household,completed,32.89
+100032,2026-11-21,441,london ,Frozen,cancelled,23.06
+100033,2026-11-28,47313,Manchester,Bakery,completed,27.58
+100034,2026-11-26,47073,London,Drinks,cancelled,32.68
+100035,21/11/2026,14307,Manchester,Household,completed,24.98
+100036,2026-11-22,32282,Manchester,Bakery,refunded,31.29
+100037,2026-11-28,36699,Glasgow,Drinks,refunded,34.61
+100038,2026-11-23,26941,Manchester,Frozen,completed,33.27
+100039,26/11/2026,36889,Manchester,Household,completed,31.13
+100040,2026-11-22,17644,Birmingham,Household,refunded,24.53
+100041,2026-11-22,1928,Glasgow,Bakery,completed,31.78
+100042,2026-11-20,40618, Leeds,Grocery,refunded,47.24
+100043,2026-11-21,1524,london ,Household,cancelled,51.41
+100044,2026-11-22,35583,Leeds,Bakery,completed,32.45
+100045,2026-11-22,17007,london ,Grocery,refunded,10.21
+100046,2026-11-26,6296,Birmingham,Frozen,completed,13.51
+100047,2026-11-25,12387,Manchester,Household,completed,58.02
+100048,20/11/2026,12094,Manchester,Bakery,completed,31.05
+100049,2026-11-22,33770,Bristol,Household,completed,59.25
+100050,25/11/2026,12788,Leeds,Grocery,cancelled,26.97
+100051,2026-11-20,26510,Birmingham,Frozen,cancelled,78.79
+100052,2026-11-25,21622,Bristol,Household,completed,61.88
+100053,2026-11-26,40896,London,Bakery,completed,8.48
+100054,2026-11-24,32611,Birmingham,Grocery,refunded,35.27
+100055,2026-11-20,49893,Birmingham,Household,completed,15.28
+100056,2026-11-21,34123,Manchester,Household,completed,20.50
+100057,2026-11-28,30918,Leeds,Household,cancelled,5.15
+100058,2026-11-20,34761,Glasgow,Household,completed,17.61
+100059,2026-11-28,26792,london ,Grocery,completed,60.76
+100060,2026-11-26,34299,Manchester,Household,completed,28.49
+100061,2026-11-23,3412,Bristol,Frozen,completed,40.22
+100062,2026-11-21,44696,london ,Drinks,cancelled,24.72
+100063,2026-11-22,33250,Bristol,Drinks,completed,15.34
+100064,2026-11-23,12844,London,Grocery,completed,12.98
+100065,2026-11-24,14586,Glasgow,Grocery,completed,unknown
+100066,2026-11-22,22525, Leeds,Bakery,completed,22.24
+100067,2026-11-21,48977,Glasgow,Household,completed,77.48
+100068,2026-11-25,12050,london ,Drinks,cancelled,37.61
+100069,2026-11-21,44914, Leeds,Drinks,completed,33.19
+100070,2026-11-21,45481,Bristol,Drinks,completed,38.25
+100071,2026-11-23,37308,Glasgow,Household,cancelled,21.87
+100072,2026-11-24,1581,Bristol,Household,cancelled,31.14
+100073,2026-11-26,38742,Leeds,Bakery,completed,21.97
+100074,2026-11-27,37190,Glasgow,Grocery,refunded,3.38
+100075,2026-11-21,6908,Bristol,Grocery,completed,33.33
+100076,2026-11-22,34181,Bristol,Household,refunded,25.02
+100077,2026-11-25,47248,Manchester,Frozen,completed,45.44
+100078,2026-11-26,35478,London,Frozen,completed,22.50
+100079,2026-11-20,41628,london ,Bakery,completed,24.93
+100080,2026-11-23,47892,Manchester,Drinks,completed,17.09
+100081,2026-11-22,20484,Manchester,Bakery,completed,2.90
+100082,2026-11-25,12124,Glasgow,Household,completed,51.35
+100083,2026-11-24,26386,Bristol,Frozen,completed,33.72
+100084,2026-11-27,34576,Glasgow,Grocery,completed,14.32
+100085,2026-11-20,10309,london ,Bakery,completed,26.72
+100086,2026-11-22,17466,London,Bakery,cancelled,31.14
+100087,22/11/2026,17690,Manchester,Household,refunded,80.28
+100088,2026-11-21,5961, Leeds,Bakery,completed,64.31
+100089,2026-11-28,30621,Manchester,Drinks,completed,19.21
+100090,2026-11-22,42857, Leeds,Grocery,refunded,27.46
+100091,2026-11-27,47136,Birmingham,Frozen,completed,27.23
+100092,2026-11-24,36411,Manchester,Drinks,completed,56.52
+100093,2026-11-23,41965,Bristol,Household,refunded,18.89
+100094,2026-11-21,12660,london ,Grocery,refunded,10.08
+100095,2026-11-21,33526,Leeds,Bakery,completed,60.51
+100096,2026-11-26,20821,Birmingham,Frozen,cancelled,40.10
+100097,2026-11-20,13428,Bristol,Drinks,completed,18.74
+100098,2026-11-22,33650,Leeds,Frozen,completed,18.32
+100099,2026-11-28,8931,Birmingham,Household,cancelled,3.76
+100100,2026-11-26,8887,Birmingham,Frozen,cancelled,27.54
+100101,2026-11-28,21936,Leeds,Grocery,completed,16.62
+100102,2026-11-24,39164,Manchester,Household,completed,58.06
+100103,2026-11-26,25012,London,Bakery,completed,18.78
+100104,2026-11-26,34064,Leeds,Drinks,completed,22.97
+100105,2026-11-25,32608,Manchester,Household,completed,52.00
+100106,2026-11-26,30377,london ,Household,completed,34.87
+100107,2026-11-21,21017,London,Drinks,cancelled,31.78
+100108,2026-11-26,4575,Birmingham,Grocery,refunded,56.90
+100109,2026-11-23,15673,Glasgow,Household,completed,5.61
+100110,2026-11-21,42567,london ,Frozen,completed,33.38
+100111,2026-11-21,38,Glasgow,Bakery,completed,9.69
+100112,2026-11-20,23364,Birmingham,Grocery,completed,103.46
+100113,2026-11-20,30975,Birmingham,Bakery,completed,19.64
+100114,2026-11-20,45739,Birmingham,Frozen,completed,21.21
+100115,2026-11-23,17950,london ,Bakery,completed,42.90
+100116,2026-11-27,32862,Glasgow,Drinks,completed,47.76
+100117,2026-11-28,43715,Birmingham,Drinks,completed,14.88
+100118,2026-11-21,37262,Manchester,Bakery,completed,36.71
+100119,2026-11-23,2203, Leeds,Frozen,refunded,33.54
+100120,2026-11-20,23569,Bristol,Household,completed,12.49
+100121,2026-11-28,34845,Leeds,Frozen,completed,41.27
+100122,2026-11-21,47289,Birmingham,Drinks,refunded,26.13
+100123,2026-11-28,46840,London,Frozen,refunded,29.93
+100124,2026-11-22,47392,Glasgow,Grocery,completed,38.70
+100125,2026-11-21,9584,London,Drinks,refunded,33.16
+100126,2026-11-20,32660,Manchester,Frozen,completed,54.63
+100127,2026-11-26,4008,Bristol,Household,refunded,47.70
+100128,2026-11-25,48799, Leeds,Frozen,completed,57.53
+100129,2026-11-20,27817,Manchester,Grocery,cancelled,10.60
+100130,2026-11-23,40036,Birmingham,Grocery,completed,7.67
+100131,2026-11-26,38710,Leeds,Household,refunded,54.46
+100132,2026-11-23,36016,Leeds,Household,completed,14.22
+100133,2026-11-26,44512,Leeds,Household,completed,18.83
+100134,2026-11-28,1217,Leeds,Drinks,cancelled,47.79
+100135,2026-11-26,47716,Bristol,Bakery,completed,14.33
+100136,21/11/2026,21316,Glasgow,Frozen,completed,22.86
+100137,2026-11-24,2083,Birmingham,Drinks,refunded,4.85
+100138,2026-11-26,29603,london ,Bakery,completed,31.20
+100139,2026-11-24,6727,Glasgow,Drinks,completed,10.35
+100140,2026-11-23,,Glasgow,Grocery,completed,56.07
+100141,2026-11-28,28031,Manchester,Household,refunded,15.16
+100142,2026-11-20,26375,Birmingham,Household,completed,17.62
+100143,2026-11-25,9883, Leeds,Frozen,completed,8.06
+100144,2026-11-28,24719, Leeds,Frozen,completed,113.84
+100145,2026-11-27,43782,Leeds,Household,refunded,19.60
+100146,2026-11-25,41114,London,Frozen,cancelled,35.82
+100147,2026-11-26,25230,London,Bakery,cancelled,6.64
+100148,2026-11-24,15372,London,Frozen,refunded,13.11
+100149,2026-11-20,36751,Bristol,Drinks,completed,42.91
+100150,2026-11-21,12596,Leeds,Bakery,completed,51.16
+100151,2026-11-27,32662,Birmingham,Bakery,completed,24.59
+100152,2026-11-25,6700,Glasgow,Grocery,refunded,54.47
+100153,2026-11-28,3503,Bristol,Drinks,refunded,11.64
+100154,2026-11-28,44751,Bristol,Bakery,completed,16.05
+100155,2026-11-23,40829,Glasgow,Bakery,completed,35.09
+100156,2026-11-23,,Leeds,Drinks,completed,14.98
+100157,2026-11-26,10310,Manchester,Grocery,completed,22.98
+100158,2026-11-24,35558, Leeds,Bakery,completed,67.19
+100159,2026-11-21,37775,london ,Bakery,cancelled,23.27
+100160,2026-11-24,16474, Leeds,Household,completed,12.26
+100161,2026-11-22,9414,Glasgow,Household,completed,unknown
+100162,2026-11-25,4220,London,Drinks,completed,21.84
+100163,2026-11-20,3778,Birmingham,Frozen,cancelled,24.58
+100164,2026-11-24,47512,London,Bakery,completed,87.50
+100165,2026-11-22,13772,Manchester,Drinks,completed,34.14
+100166,2026-11-28,6609, Leeds,Household,refunded,18.80
+100167,2026-11-24,18143,Bristol,Household,completed,19.60
+100168,2026-11-24,48604,Leeds,Bakery,completed,19.50
+100169,2026-11-22,22960,Leeds,Household,completed,12.37
+100170,2026-11-20,49906,Birmingham,Grocery,completed,8.15
+100171,2026-11-25,14394, Leeds,Household,completed,36.04
+100172,2026-11-24,,london ,Grocery,completed,61.82
+100173,2026-11-25,7481,Manchester,Household,refunded,40.65
+100174,2026-11-27,33767,London,Frozen,refunded,14.93
+100175,2026-11-27,21505,Glasgow,Frozen,completed,5.78
+100176,2026-11-23,32184,Manchester,Bakery,completed,23.86
+100177,2026-11-22,2509,Bristol,Drinks,cancelled,30.81
+100178,2026-11-25,36373, Leeds,Household,completed,17.37
+100179,2026-11-21,9947,Bristol,Bakery,completed,60.43
+100180,25/11/2026,11909,london ,Grocery,cancelled,87.61
+100181,2026-11-27,12915,london ,Household,completed,40.71
+100182,2026-11-25,11241, Leeds,Grocery,completed,13.89
+100183,2026-11-24,4524,Birmingham,Drinks,completed,38.84
+100184,2026-11-26,18301, Leeds,Bakery,cancelled,16.69
+100185,2026-11-21,18670,Manchester,Drinks,completed,49.42
+100186,2026-11-27,41921,Manchester,Drinks,refunded,13.41
+100187,2026-11-25,26971,Bristol,Bakery,cancelled,48.25
+100188,2026-11-24,6840,Manchester,Household,completed,8.55
+100189,2026-11-21,38681,Bristol,Grocery,completed,unknown
+100190,2026-11-27,3992,Birmingham,Grocery,refunded,30.40
+100191,2026-11-26,30293,london ,Bakery,cancelled,49.07
+100192,2026-11-23,237,Leeds,Frozen,completed,31.10
+100193,2026-11-27,1585,Manchester,Drinks,refunded,27.90
+100194,2026-11-28,33405,Glasgow,Drinks,completed,6.60
+100195,2026-11-23,36577,Manchester,Household,completed,5.76
+100196,2026-11-21,40503,Manchester,Household,completed,10.72
+100197,2026-11-23,34805,London,Household,completed,53.97
+100198,2026-11-27,27273,Glasgow,Grocery,completed,42.14
+100199,2026-11-24,36707,Leeds,Frozen,cancelled,24.85
+100200,2026-11-21,28132, Leeds,Household,completed,54.77
+100201,2026-11-26,25046,Bristol,Household,completed,18.96
+100202,2026-11-21,34529, Leeds,Grocery,completed,21.50
+100203,2026-11-26,39195,Bristol,Drinks,completed,47.31
+100204,2026-11-20,6084,Birmingham,Drinks,cancelled,31.14
+100205,2026-11-24,37501,Manchester,Grocery,refunded,42.59
+100206,2026-11-23,42092,Glasgow,Grocery,refunded,19.28
+100207,2026-11-20,40436,Birmingham,Frozen,cancelled,10.44
+100208,2026-11-20,4913,Leeds,Grocery,refunded,20.22
+100209,2026-11-22,48149,Manchester,Grocery,completed,25.91
+100210,2026-11-28,7464,Birmingham,Grocery,refunded,23.58
+100211,2026-11-25,2057,london ,Household,completed,9.67
+100212,2026-11-27,48651,Leeds,Frozen,completed,23.06
+100213,23/11/2026,44810,london ,Household,cancelled,43.04
+100214,2026-11-27,45707, Leeds,Bakery,completed,28.68
+100215,2026-11-25,24745,Birmingham,Bakery,refunded,16.26
+100216,2026-11-21,6705,Glasgow,Frozen,completed,29.10
+100217,2026-11-20,29276,Bristol,Drinks,completed,11.50
+100218,2026-11-23,7918,Leeds,Bakery,cancelled,13.44
+100219,2026-11-22,47092,Glasgow,Frozen,completed,47.52
+100220,2026-11-21,16618,Glasgow,Drinks,completed,unknown
+100221,2026-11-28,33372,Leeds,Household,completed,17.02
+100222,2026-11-28,43251,Glasgow,Drinks,completed,33.20
+100223,2026-11-26,41948,Glasgow,Frozen,completed,26.90
+100224,2026-11-23,19814,London,Grocery,cancelled,35.71
+100225,2026-11-21,43567,Manchester,Bakery,completed,21.18
+100226,2026-11-26,34157,Manchester,Household,cancelled,47.00
+100227,2026-11-22,6668,london ,Bakery,refunded,39.08
+100228,2026-11-23,8841,Glasgow,Drinks,completed,34.29
+100229,2026-11-23,40157,Bristol,Bakery,completed,29.29
+100230,2026-11-28,1577,london ,Grocery,completed,8.93
+100231,2026-11-22,45,Bristol,Grocery,completed,36.15
+100232,2026-11-26,,Birmingham,Drinks,completed,20.22
+100233,2026-11-25,27145,Leeds,Bakery,completed,45.74
+100234,2026-11-23,42884,Glasgow,Frozen,cancelled,63.07
+100235,2026-11-24,4311,Glasgow,Frozen,completed,unknown
+100236,2026-11-23,16020, Leeds,Bakery,completed,32.92
+100237,2026-11-26,25374,Leeds,Household,completed,45.12
+100238,2026-11-25,32298,Birmingham,Drinks,completed,11.44
+100239,2026-11-22,8894,Birmingham,Household,completed,50.95
+100240,2026-11-25,47544,Bristol,Grocery,completed,10.84
+100241,2026-11-24,28997,Glasgow,Grocery,completed,17.09
+100242,23/11/2026,41826,Manchester,Drinks,refunded,46.00
+100243,2026-11-27,30743,London,Household,cancelled,29.21
+100244,2026-11-26,1286,London,Bakery,refunded,5.18
+100245,2026-11-27,2723,Bristol,Drinks,cancelled,3.59
+100246,2026-11-28,37967,london ,Household,cancelled,40.18
+100247,2026-11-27,43127,Leeds,Household,cancelled,29.42
+100248,2026-11-28,38249,london ,Bakery,completed,12.06
+100249,2026-11-24,48840,london ,Grocery,refunded,1.09
+100250,2026-11-26,32605, Leeds,Grocery,completed,40.98
+100251,2026-11-20,26123,London,Drinks,completed,7.59
+100252,2026-11-28,12877,Birmingham,Household,completed,19.21
+100253,2026-11-22,11549,Manchester,Household,completed,50.54
+100254,23/11/2026,26203,Manchester,Bakery,completed,28.05
+100255,2026-11-24,49684,Glasgow,Frozen,completed,18.93
+100256,2026-11-20,,Glasgow,Household,refunded,23.42
+100257,2026-11-23,14989,Birmingham,Frozen,completed,3.43
+100258,2026-11-22,44977,Manchester,Drinks,completed,17.04
+100259,2026-11-20,31972,Manchester,Grocery,completed,20.10
+100260,2026-11-28,23871,Birmingham,Household,completed,31.87
+100261,2026-11-26,41918,london ,Bakery,refunded,21.27
+100262,2026-11-23,27259,Glasgow,Frozen,cancelled,7.27
+100263,2026-11-26,9852,Leeds,Frozen,completed,12.96
+100264,2026-11-25,12704,Glasgow,Grocery,cancelled,6.17
+100265,21/11/2026,32652,Birmingham,Household,completed,39.31
+100266,26/11/2026,25625, Leeds,Frozen,completed,28.23
+100267,2026-11-23,41816,Manchester,Drinks,completed,29.09
+100268,2026-11-20,12556,Glasgow,Grocery,completed,30.62
+100269,2026-11-24,40884,London,Household,completed,25.91
+100270,2026-11-21,26309,Manchester,Bakery,completed,22.39
+100271,2026-11-23,42822,Glasgow,Bakery,cancelled,43.52
+100272,2026-11-21,,london ,Drinks,refunded,20.54
+100273,2026-11-24,14118,london ,Grocery,cancelled,25.71
+100274,2026-11-25,35672,Leeds,Grocery,completed,15.99
+100275,2026-11-25,32454,Bristol,Bakery,refunded,3.31
+100276,2026-11-27,30171, Leeds,Frozen,cancelled,24.90
+100277,2026-11-27,19687,Leeds,Drinks,completed,21.13
+100278,2026-11-26,26072,london ,Bakery,completed,36.00
+100279,2026-11-23,41747,London,Bakery,completed,unknown
+100280,2026-11-20,13848,Bristol,Drinks,completed,3.88
+100281,2026-11-23,18444,Bristol,Bakery,cancelled,3.84
+100282,2026-11-23,28258,Leeds,Bakery,cancelled,42.61
+100283,2026-11-22,14844, Leeds,Drinks,completed,20.89
+100284,2026-11-23,44585,London,Grocery,completed,81.71
+100285,2026-11-20,6675,london ,Grocery,cancelled,29.44
+100286,2026-11-22,18943,Birmingham,Frozen,completed,11.15
+100287,2026-11-25,19643,Glasgow,Grocery,completed,unknown
+100288,2026-11-25,30742,Birmingham,Drinks,cancelled,16.83
+100289,2026-11-27,30711, Leeds,Frozen,cancelled,24.50
+100290,2026-11-28,2572, Leeds,Drinks,cancelled,18.20
+100291,2026-11-23,29795,Manchester,Household,cancelled,34.23
+100292,2026-11-28,7178,Birmingham,Frozen,completed,43.39
+100293,2026-11-28,4952,Manchester,Grocery,completed,4.71
+100294,2026-11-26,38767,London,Frozen,completed,26.57
+100295,2026-11-21,35624,Bristol,Frozen,cancelled,45.65
+100296,20/11/2026,36619,Manchester,Bakery,completed,15.56
+100297,2026-11-23,13223,London,Bakery,refunded,4.36
+100298,2026-11-25,440,London,Frozen,completed,55.20
+100299,2026-11-26,42921,London,Bakery,cancelled,23.04
+100300,2026-11-24,24967,Glasgow,Grocery,refunded,7.49
+100301,2026-11-25,3195,Manchester,Grocery,completed,29.45
+100302,2026-11-25,,Birmingham,Household,completed,38.64
+100303,2026-11-27,40608,london ,Bakery,completed,12.96
+100304,2026-11-20,15829,london ,Bakery,completed,17.23
+100305,2026-11-20,29512,Manchester,Household,completed,37.24
+100306,2026-11-21,9806,london ,Frozen,cancelled,11.94
+100307,2026-11-21,22005,London,Household,cancelled,4.77
+100308,2026-11-26,24387,Manchester,Grocery,completed,44.53
+100309,2026-11-24,22398,Glasgow,Grocery,cancelled,53.83
+100310,2026-11-21,37821,Glasgow,Bakery,refunded,21.63
+100311,2026-11-24,42959,London,Household,cancelled,23.95
+100312,2026-11-24,1979,Glasgow,Bakery,completed,23.13
+100313,2026-11-28,,London,Grocery,completed,34.22
+100314,2026-11-24,31558,Leeds,Household,refunded,3.79
+100315,2026-11-26,35288,Leeds,Bakery,completed,15.49
+100316,2026-11-22,44126,Bristol,Grocery,completed,79.71
+100317,2026-11-21,29860,Bristol,Grocery,completed,45.92
+100318,2026-11-20,22822,Leeds,Grocery,cancelled,36.69
+100319,2026-11-25,41843,Birmingham,Grocery,cancelled,42.86
+100320,2026-11-25,, Leeds,Drinks,refunded,41.08
+100321,2026-11-28,6350,Glasgow,Grocery,refunded,32.83
+100322,2026-11-28,44428,Leeds,Household,completed,9.38
+100323,2026-11-26,25154,Birmingham,Grocery,completed,10.93
+100324,2026-11-22,4222,Leeds,Bakery,completed,10.32
+100325,2026-11-27,27839,Manchester,Grocery,cancelled,17.46
+100326,2026-11-20,2961,Leeds,Household,refunded,23.83
+100327,2026-11-24,10307, Leeds,Frozen,completed,61.15
+100328,2026-11-25,15637,Leeds,Frozen,cancelled,134.17
+100329,2026-11-28,48742,Glasgow,Bakery,completed,33.84
+100330,2026-11-26,15145,Leeds,Bakery,refunded,14.64
+100331,2026-11-27,39752,Birmingham,Bakery,completed,13.40
+100332,2026-11-28,28332,london ,Bakery,completed,60.25
+100333,2026-11-26,17585,Leeds,Drinks,refunded,15.92
+100334,2026-11-20,19840,london ,Grocery,completed,8.47
+100335,2026-11-28,4416,Bristol,Household,completed,16.14
+100336,2026-11-24,37334,Bristol,Household,completed,18.67
+100337,2026-11-20,, Leeds,Household,cancelled,64.95
+100338,2026-11-27,23576,Manchester,Bakery,completed,24.96
+100339,2026-11-21,19608,Bristol,Frozen,completed,30.27
+100340,2026-11-24,43868,Manchester,Bakery,cancelled,42.43
+100341,2026-11-28,29153,Manchester,Bakery,completed,55.70
+100342,2026-11-22,37625,Glasgow,Frozen,completed,9.18
+100343,2026-11-21,13872,Manchester,Drinks,completed,0.60
+100344,2026-11-22,44271, Leeds,Grocery,cancelled,13.63
+100345,2026-11-22,14004,london ,Bakery,refunded,32.86
+100346,2026-11-27,7896,Bristol,Bakery,refunded,71.44
+100347,2026-11-23,5952,Birmingham,Drinks,cancelled,1.45
+100348,2026-11-25,44910,Bristol,Frozen,completed,27.85
+100349,22/11/2026,27904,Birmingham,Drinks,completed,21.48
+100350,2026-11-21,40532,london ,Drinks,completed,18.96
+100351,2026-11-22,15126,Leeds,Grocery,completed,unknown
+100352,2026-11-23,32051,Bristol,Grocery,refunded,7.92
+100353,2026-11-21,34788,Manchester,Bakery,completed,69.42
+100354,2026-11-23,38485,Bristol,Bakery,completed,27.28
+100355,2026-11-26,27446,london ,Grocery,cancelled,5.52
+100356,2026-11-26,4131,London,Drinks,refunded,53.47
+100357,2026-11-24,,London,Drinks,cancelled,34.89
+100358,2026-11-27,48097,London,Drinks,completed,15.30
+100359,2026-11-27,42835, Leeds,Grocery,completed,24.85
+100360,2026-11-26,47572,Leeds,Drinks,refunded,64.99
+100361,2026-11-28,49286,London,Frozen,refunded,31.12
+100362,2026-11-22,49407, Leeds,Grocery,completed,11.75
+100363,26/11/2026,18031,Manchester,Household,refunded,53.81
+100364,2026-11-20,11190,Manchester,Frozen,refunded,7.15
+100365,2026-11-27,21858,london ,Household,cancelled,17.06
+100366,2026-11-27,46377,Birmingham,Bakery,refunded,54.18
+100367,2026-11-27,2736,Birmingham,Grocery,completed,13.93
+100368,2026-11-21,46965, Leeds,Bakery,completed,16.56
+100369,2026-11-28,8932,Leeds,Drinks,completed,38.15
+100370,2026-11-22,37139,Manchester,Grocery,completed,78.54
+100371,2026-11-26,29292,Birmingham,Drinks,refunded,29.17
+100372,2026-11-25,26551, Leeds,Bakery,completed,58.60
+100373,2026-11-27,16048,Birmingham,Bakery,completed,51.15
+100374,2026-11-26,46282,Leeds,Drinks,cancelled,10.21
+100375,2026-11-22,44635,London,Household,cancelled,6.82
+100376,2026-11-27,959,Leeds,Frozen,completed,69.97
+100377,2026-11-25,12972,London,Frozen,completed,19.60
+100378,2026-11-27,3972,london ,Drinks,completed,50.10
+100379,2026-11-21,39191,london ,Drinks,completed,18.67
+100380,2026-11-25,34307,Glasgow,Household,completed,35.85
+100381,2026-11-25,22898,Glasgow,Frozen,completed,16.70
+100382,2026-11-24,35047,Leeds,Frozen,completed,10.03
+100383,2026-11-27,4586,London,Drinks,completed,16.83
+100384,2026-11-23,36840,Birmingham,Drinks,completed,25.34
+100385,2026-11-21,14664,London,Bakery,completed,28.80
+100386,2026-11-27,275, Leeds,Grocery,completed,26.64
+100387,2026-11-22,34460,Glasgow,Drinks,completed,60.58
+100388,2026-11-25,5972, Leeds,Grocery,refunded,13.71
+100389,2026-11-22,17805,Birmingham,Grocery,completed,20.15
+100390,2026-11-20,27522,london ,Drinks,cancelled,unknown
+100391,2026-11-25,40602,London,Bakery,completed,25.52
+100392,2026-11-23,7005,Birmingham,Frozen,refunded,18.16
+100393,2026-11-20,163,Bristol,Grocery,completed,14.26
+100394,2026-11-20,35022,Glasgow,Grocery,completed,39.42
+100395,2026-11-27,17385,London,Frozen,cancelled,26.11
+100396,2026-11-26,18441,Birmingham,Frozen,completed,14.62
+100397,2026-11-28,30322,london ,Bakery,completed,5.48
+100398,2026-11-21,39724, Leeds,Household,completed,9.83
+100399,2026-11-20,39147,Leeds,Frozen,completed,37.36
+100400,2026-11-27,43437, Leeds,Bakery,refunded,3.90
+100401,2026-11-23,8884,Glasgow,Drinks,refunded,26.42
+100402,2026-11-24,37362,Leeds,Frozen,cancelled,39.49
+100403,2026-11-28,48457,Manchester,Household,refunded,7.33
+100404,2026-11-28,9515, Leeds,Grocery,completed,64.26
+100405,2026-11-21,4813, Leeds,Frozen,completed,8.89
+100406,2026-11-24,6285,Leeds,Frozen,completed,33.29
+100407,2026-11-24,30764,Birmingham,Bakery,completed,20.70
+100408,26/11/2026,40275,Birmingham,Frozen,completed,2.72
+100409,2026-11-28,36050,Bristol,Bakery,cancelled,16.31
+100410,2026-11-20,40006,Birmingham,Bakery,completed,18.93
+100411,2026-11-21,,Leeds,Frozen,cancelled,12.95
+100412,2026-11-23,16194,london ,Bakery,completed,19.61
+100413,2026-11-20,39699,London,Bakery,cancelled,10.31
+100414,2026-11-28,19216,London,Frozen,refunded,35.76
+100415,2026-11-28,489,Birmingham,Grocery,completed,48.13
+100416,2026-11-28,30878,Leeds,Drinks,cancelled,46.91
+100417,2026-11-27,19626,Glasgow,Frozen,completed,17.20
+100418,2026-11-24,23336,Leeds,Frozen,refunded,29.51
+100419,2026-11-28,,Birmingham,Household,refunded,22.87
+100420,2026-11-28,3274,london ,Household,refunded,16.83
+100421,2026-11-22,37124,Birmingham,Drinks,completed,11.21
+100422,27/11/2026,23315,Bristol,Household,completed,41.58
+100423,2026-11-21,39251,Glasgow,Drinks,cancelled,34.85
+100424,2026-11-28,10447, Leeds,Bakery,completed,42.66
+100425,2026-11-27,11585,Birmingham,Frozen,cancelled,41.62
+100426,2026-11-25,25796,london ,Household,cancelled,40.05
+100427,2026-11-22,6053,Bristol,Grocery,completed,34.53
+100428,2026-11-28,1299,Leeds,Drinks,completed,12.30
+100429,2026-11-20,15740,Manchester,Grocery,cancelled,72.33
+100430,2026-11-23,14695,Birmingham,Bakery,refunded,51.88
+100431,2026-11-27,33126,london ,Grocery,completed,7.97
+100432,2026-11-20,31606, Leeds,Bakery,cancelled,56.71
+100433,2026-11-22,38597, Leeds,Drinks,completed,3.99
+100434,2026-11-27,46054,london ,Frozen,completed,40.00
+100435,2026-11-20,36785,Glasgow,Drinks,completed,9.92
+100436,2026-11-25,8145,london ,Drinks,refunded,59.99
+100437,2026-11-25,9639, Leeds,Frozen,completed,21.20
+100438,26/11/2026,34097,Bristol,Frozen,completed,31.47
+100439,2026-11-27,48422,Bristol,Bakery,cancelled,18.29
+100440,2026-11-21,48102, Leeds,Bakery,completed,34.27
+100441,2026-11-28,15343, Leeds,Frozen,completed,15.08
+100442,2026-11-22,39060, Leeds,Household,refunded,6.62
+100443,2026-11-27,45221,Birmingham,Frozen,completed,32.27
+100444,2026-11-21,28133,Birmingham,Bakery,completed,39.06
+100445,2026-11-20,41443,London,Frozen,cancelled,19.09
+100446,2026-11-26,27384,Birmingham,Frozen,cancelled,43.04
+100447,2026-11-26,31207,Leeds,Grocery,completed,unknown
+100448,2026-11-24,42062,Leeds,Frozen,completed,11.26
+100449,2026-11-26,29630,Glasgow,Grocery,cancelled,54.77
+100450,2026-11-26,34191,Glasgow,Frozen,completed,6.66
+100451,2026-11-25,39216,Glasgow,Drinks,cancelled,13.75
+100452,2026-11-27,12506,Manchester,Household,completed,33.81
+100453,2026-11-28,22802,Birmingham,Bakery,refunded,22.33
+100454,2026-11-26,21937,Glasgow,Drinks,completed,11.30
+100455,2026-11-22,11571,london ,Bakery,completed,17.90
+100456,2026-11-27,21497,london ,Frozen,completed,37.27
+100457,2026-11-20,45040,Leeds,Household,cancelled,7.37
+100458,2026-11-27,43092,Manchester,Drinks,refunded,19.59
+100459,2026-11-21,45577,Manchester,Drinks,completed,22.43
+100460,2026-11-28,34927,Leeds,Household,completed,45.55
+100461,2026-11-24,45154,London,Household,completed,47.41
+100462,2026-11-21,17225,london ,Frozen,completed,91.24
+100463,2026-11-24,44477,London,Grocery,completed,12.10
+100464,2026-11-21,49255,Glasgow,Drinks,refunded,19.55
+100465,27/11/2026,35670,London,Frozen,completed,4.55
+100466,2026-11-26,44274,Birmingham,Household,refunded,8.29
+100467,2026-11-26,31227,Bristol,Frozen,cancelled,49.50
+100468,2026-11-26,36487,Leeds,Grocery,cancelled,26.73
+100469,2026-11-27,11732,Bristol,Bakery,refunded,29.33
+100470,2026-11-28,31034,Manchester,Bakery,cancelled,50.33
+100471,2026-11-22,2697,London,Bakery,completed,16.74
+100472,2026-11-26,45827,Glasgow,Grocery,completed,9.46
+100473,2026-11-21,44743,Leeds,Grocery,completed,9.34
+100474,2026-11-21,16903,Manchester,Household,completed,9.65
+100475,2026-11-26,20977,London,Bakery,refunded,unknown
+100476,2026-11-23,8176,Manchester,Frozen,cancelled,7.11
+100477,2026-11-27,21948, Leeds,Bakery,completed,27.46
+100478,2026-11-27,40616,Birmingham,Bakery,refunded,20.78
+100479,2026-11-23,43755,Leeds,Grocery,completed,7.47
+100480,27/11/2026,28583,London,Bakery,completed,85.86
+100481,2026-11-28,14623,Leeds,Frozen,refunded,34.54
+100482,2026-11-24,16931,Bristol,Bakery,cancelled,45.63
+100483,2026-11-28,20916,Bristol,Grocery,completed,32.22
+100484,2026-11-25,25377, Leeds,Drinks,completed,12.35
+100485,2026-11-25,28270,Glasgow,Household,cancelled,22.65
+100486,2026-11-23,1603,Bristol,Grocery,cancelled,7.35
+100487,2026-11-21,34779,Bristol,Grocery,completed,27.68
+100488,2026-11-21,9366,Manchester,Household,refunded,41.22
+100489,2026-11-26,6766, Leeds,Household,completed,5.40
+100490,2026-11-23,45593,Bristol,Grocery,cancelled,23.69
+100491,2026-11-27,40699, Leeds,Bakery,refunded,25.10
+100492,2026-11-27,45927,Birmingham,Household,cancelled,21.34
+100493,2026-11-24,26193,Glasgow,Grocery,completed,28.74
+100494,2026-11-26,12244, Leeds,Bakery,cancelled,6.89
+100495,2026-11-24,1814,Leeds,Drinks,completed,14.41
+100496,2026-11-24,26206,Birmingham,Household,completed,30.43
+100497,2026-11-24,9591, Leeds,Frozen,cancelled,7.68
+100498,2026-11-20,31476,London,Grocery,refunded,12.53
+100499,2026-11-27,29796,Bristol,Drinks,completed,27.85
+100500,2026-11-25,19144,London,Drinks,refunded,68.53
+100501,2026-11-27,30878,London,Household,cancelled,31.72
+100502,2026-11-28,37832,Glasgow,Bakery,completed,31.98
+100503,27/11/2026,30770,Bristol,Grocery,refunded,39.72
+100504,2026-11-25,33206,Glasgow,Household,completed,39.17
+100505,2026-11-27,38801,Birmingham,Frozen,refunded,6.82
+100506,2026-11-22,3738,Glasgow,Bakery,cancelled,102.33
+100507,2026-11-20,34187,Manchester,Drinks,completed,18.72
+100508,2026-11-28,37393,Bristol,Drinks,completed,8.48
+100509,2026-11-20,35039,Manchester,Grocery,cancelled,30.96
+100510,2026-11-25,9770,Birmingham,Household,completed,30.53
+100511,2026-11-23,47487,Manchester,Grocery,completed,5.60
+100512,2026-11-25,,Manchester,Frozen,completed,35.69
+100513,2026-11-28,10183,Leeds,Bakery,refunded,80.59
+100514,2026-11-23,509,london ,Frozen,completed,14.65
+100515,2026-11-21,7695,london ,Bakery,completed,5.94
+100516,2026-11-28,49778,Bristol,Frozen,completed,26.53
+100517,2026-11-23,42007, Leeds,Frozen,completed,14.05
+100518,2026-11-27,7104,Glasgow,Grocery,completed,16.01
+100519,2026-11-20,11864,Leeds,Grocery,completed,4.82
+100520,2026-11-20,5024,London,Grocery,completed,30.59
+100521,2026-11-25,,Birmingham,Household,completed,19.49
+100522,2026-11-20,16136,Manchester,Bakery,completed,9.11
+100523,2026-11-25,26485,Manchester,Household,completed,36.21
+100524,2026-11-22,2498,Birmingham,Drinks,completed,15.53
+100525,2026-11-24,46364,London,Household,cancelled,29.89
+100526,2026-11-23,142,london ,Household,completed,19.46
+100527,2026-11-20,37893,Leeds,Frozen,refunded,89.33
+100528,2026-11-28,34772,Manchester,Drinks,cancelled,26.11
+100529,2026-11-22,23315, Leeds,Household,cancelled,13.28
+100530,2026-11-26,37359,Leeds,Drinks,completed,21.86
+100531,22/11/2026,28721,Manchester,Grocery,refunded,62.47
+100532,2026-11-26,26746,London,Drinks,refunded,40.95
+100533,2026-11-23,26707,London,Household,completed,53.84
+100534,2026-11-22,5032,Leeds,Household,completed,7.43
+100535,27/11/2026,26908,Glasgow,Frozen,completed,39.03
+100536,2026-11-23,18287,London,Drinks,completed,50.69
+100537,2026-11-25,49017, Leeds,Grocery,refunded,14.97
+100538,2026-11-28,6688,Manchester,Grocery,cancelled,74.86
+100539,2026-11-27,24971,Manchester,Household,cancelled,92.13
+100540,2026-11-25,41411,Bristol,Drinks,completed,7.93
+100541,2026-11-21,44790,Leeds,Drinks,completed,22.05
+100542,2026-11-24,46838,Manchester,Household,cancelled,31.53
+100543,2026-11-25,5749, Leeds,Grocery,cancelled,17.95
+100544,2026-11-27,33452,London,Grocery,cancelled,45.02
+100545,2026-11-20,35164,Manchester,Grocery,completed,4.99
+100546,2026-11-20,,Leeds,Household,refunded,13.56
+100547,2026-11-28,47358,London,Household,cancelled,53.84
+100548,2026-11-27,48201,Glasgow,Household,refunded,unknown
+100549,2026-11-26,,Manchester,Household,completed,49.13
+100550,21/11/2026,42584,London,Grocery,completed,18.59
+100551,2026-11-26,31226,Manchester,Drinks,completed,24.90
+100552,2026-11-20,23043,Leeds,Bakery,completed,15.70
+100553,2026-11-22,,london ,Frozen,cancelled,29.65
+100554,2026-11-26,20984,London,Grocery,completed,24.43
+100555,2026-11-24,4274, Leeds,Household,completed,19.49
+100556,2026-11-20,30872,london ,Grocery,refunded,3.95
+100557,2026-11-21,43226,Manchester,Grocery,refunded,55.22
+100558,2026-11-26,31062,London,Household,completed,27.61
+100559,2026-11-27,24176,Leeds,Household,cancelled,94.42
+100560,2026-11-28,13587,london ,Frozen,cancelled,83.63
+100561,2026-11-23,32139,Glasgow,Household,completed,unknown
+100562,2026-11-23,26216,London,Household,refunded,9.84
+100563,2026-11-26,33811,london ,Household,refunded,11.81
+100564,2026-11-28,38181,Leeds,Household,cancelled,5.39
+100565,2026-11-25,38276,London,Drinks,completed,53.33
+100566,2026-11-28,37679,Leeds,Frozen,refunded,3.38
+100567,27/11/2026,14788,Bristol,Grocery,refunded,40.61
+100568,2026-11-28,25812,Glasgow,Bakery,completed,unknown
+100569,2026-11-27,20588,london ,Drinks,completed,13.02
+100570,2026-11-27,41345,london ,Drinks,completed,24.99
+100571,2026-11-27,6580,Leeds,Frozen,completed,32.32
+100572,2026-11-24,35028,Leeds,Household,refunded,58.75
+100573,2026-11-26,48355,Manchester,Frozen,completed,1.98
+100574,2026-11-22,17408,Leeds,Frozen,refunded,17.95
+100575,2026-11-26,5352,Manchester,Household,completed,28.00
+100576,2026-11-21,13418,Leeds,Drinks,completed,17.85
+100577,2026-11-28,37917,London,Bakery,completed,10.10
+100578,2026-11-21,28768,London,Bakery,refunded,5.81
+100579,2026-11-26,25015,Birmingham,Drinks,completed,16.38
+100580,2026-11-27,9442,Manchester,Household,completed,20.98
+100581,2026-11-23,11385,Birmingham,Frozen,completed,22.76
+100582,2026-11-28,38769, Leeds,Grocery,refunded,6.62
+100583,2026-11-20,32456,Glasgow,Bakery,refunded,23.10
+100584,2026-11-22,15410,Birmingham,Frozen,completed,9.11
+100585,2026-11-24,28430,Birmingham,Drinks,completed,30.37
+100586,2026-11-23,21193,Glasgow,Household,cancelled,9.41
+100587,2026-11-20,30738,Leeds,Drinks,completed,28.33
+100588,2026-11-20,40179,Bristol,Bakery,completed,22.05
+100589,2026-11-23,43080, Leeds,Frozen,completed,18.30
+100590,2026-11-27,16704,Leeds,Bakery,cancelled,2.68
+100591,2026-11-20,36062,Glasgow,Frozen,refunded,3.07
+100592,2026-11-24,22193,Glasgow,Grocery,completed,37.70
+100593,2026-11-21,22412, Leeds,Bakery,completed,1.25
+100594,2026-11-26,36873,Bristol,Household,refunded,33.32
+100595,2026-11-20,1789,london ,Grocery,cancelled,16.57
+100596,2026-11-24,19929, Leeds,Frozen,completed,33.66
+100597,2026-11-23,23615,Manchester,Drinks,cancelled,47.41
+100598,2026-11-28,14817,Manchester,Household,cancelled,6.79
+100599,2026-11-28,33965,Manchester,Drinks,completed,32.21
+100600,2026-11-26,49520,Manchester,Drinks,completed,12.55
+100601,2026-11-21,34712,Birmingham,Bakery,completed,52.27
+100602,2026-11-28,39669,Glasgow,Bakery,completed,35.25
+100603,2026-11-22,24665,Bristol,Household,completed,15.69
+100604,2026-11-25,29288,London,Household,cancelled,19.25
+100605,2026-11-21,8729,Leeds,Drinks,completed,34.25
+100606,2026-11-27,25064,london ,Frozen,cancelled,13.57
+100607,2026-11-24,17454,Manchester,Grocery,cancelled,91.36
+100608,2026-11-23,45007,London,Drinks,completed,42.02
+100609,2026-11-23,33414,Manchester,Drinks,refunded,56.28
+100610,2026-11-26,16497,Birmingham,Household,completed,17.31
+100611,2026-11-27,24938,Leeds,Household,completed,30.15
+100612,2026-11-24,26747,Birmingham,Frozen,completed,5.08
+100613,2026-11-25,30252,Manchester,Grocery,completed,31.63
+100614,2026-11-25,27572,London,Grocery,completed,36.08
+100615,2026-11-27,40951,Birmingham,Frozen,completed,31.63
+100616,2026-11-21,23560, Leeds,Drinks,refunded,27.81
+100617,23/11/2026,24126,London,Bakery,completed,22.65
+100618,2026-11-26,16704,Manchester,Drinks,completed,21.37
+100619,2026-11-27,18067,London,Bakery,completed,5.31
+100620,2026-11-23,13998,Leeds,Drinks,completed,55.15
+100621,2026-11-27,23777,Birmingham,Bakery,completed,11.64
+100622,2026-11-28,35381,Manchester,Household,cancelled,20.08
+100623,2026-11-26,36033,Bristol,Bakery,completed,19.29
+100624,2026-11-28,37425,Manchester,Grocery,completed,86.84
+100625,2026-11-25,21950,Manchester,Bakery,completed,4.53
+100626,2026-11-20,31808,London,Bakery,completed,15.07
+100627,2026-11-23,45276,London,Drinks,cancelled,70.58
+100628,2026-11-21,45768,London,Household,cancelled,3.15
+100629,2026-11-26,16734,Birmingham,Grocery,completed,14.98
+100630,2026-11-21,30270,Bristol,Drinks,refunded,12.30
+100631,2026-11-21,37148,london ,Drinks,cancelled,30.08
+100632,2026-11-24,41651,Birmingham,Bakery,completed,41.44
+100633,2026-11-23,14435,Glasgow,Bakery,completed,32.91
+100634,2026-11-24,34341,Birmingham,Bakery,completed,20.41
+100635,2026-11-22,25972,Leeds,Drinks,completed,28.32
+100636,2026-11-27,47114,Leeds,Grocery,completed,38.45
+100637,2026-11-20,18104,london ,Frozen,cancelled,43.13
+100638,2026-11-22,6431,Bristol,Grocery,refunded,23.70
+100639,2026-11-26,41387,Birmingham,Grocery,completed,unknown
+100640,2026-11-20,8573,Manchester,Grocery,completed,4.79
+100641,2026-11-26,34470,Glasgow,Drinks,completed,unknown
+100642,2026-11-21,32757,Birmingham,Grocery,refunded,39.13
+100643,2026-11-20,32515,Manchester,Frozen,refunded,21.08
+100644,2026-11-22,23563,Glasgow,Household,cancelled,38.88
+100645,2026-11-20,30085,London,Household,completed,16.95
+100646,22/11/2026,17551,Leeds,Drinks,refunded,31.81
+100647,2026-11-26,11389,London,Household,completed,29.25
+100648,2026-11-28,41133,Manchester,Frozen,completed,31.67
+100649,2026-11-24,3755,Birmingham,Drinks,completed,13.73
+100650,2026-11-20,13341,Manchester,Drinks,completed,25.89
+100651,2026-11-21,2988,Manchester,Household,completed,11.74
+100652,2026-11-23,19669,london ,Bakery,refunded,25.98
+100653,2026-11-25,34931,Glasgow,Frozen,completed,25.41
+100654,2026-11-24,49991,London,Grocery,completed,33.73
+100655,2026-11-24,17660, Leeds,Grocery,completed,38.90
+100656,2026-11-20,43015,Glasgow,Grocery,completed,2.82
+100657,2026-11-25,46181,Leeds,Drinks,refunded,47.06
+100658,2026-11-22,822, Leeds,Grocery,completed,74.71
+100659,2026-11-20,10573,Manchester,Drinks,completed,14.12
+100660,2026-11-25,,Manchester,Drinks,completed,10.76
+100661,2026-11-25,7960,London,Frozen,completed,59.49
+100662,2026-11-25,23470,Bristol,Bakery,completed,13.71
+100663,2026-11-27,12550,london ,Grocery,completed,26.01
+100664,2026-11-23,32467,Bristol,Bakery,cancelled,49.85
+100665,24/11/2026,15285,Leeds,Drinks,completed,19.51
+100666,2026-11-26,42170,Leeds,Grocery,completed,26.71
+100667,2026-11-25,23343,london ,Grocery,completed,3.26
+100668,2026-11-23,36637, Leeds,Household,cancelled,1.99
+100669,2026-11-22,15651,Leeds,Household,completed,27.29
+100670,2026-11-20,5767, Leeds,Bakery,refunded,16.86
+100671,2026-11-21,18897,london ,Household,completed,2.43
+100672,2026-11-27,11428,Glasgow,Household,completed,18.40
+100673,2026-11-26,23247,Birmingham,Frozen,refunded,42.02
+100674,2026-11-27,42775,Birmingham,Frozen,refunded,25.43
+100675,2026-11-22,20216,London,Household,completed,16.67
+100676,2026-11-21,29156,Glasgow,Drinks,cancelled,9.08
+100677,2026-11-21,5916,Leeds,Drinks,completed,68.64
+100678,2026-11-28,28157,Leeds,Household,completed,59.33
+100679,2026-11-25,31164,London,Drinks,refunded,9.21
+100680,2026-11-26,40666,London,Bakery,completed,14.72
+100681,2026-11-23,20237,London,Drinks,completed,16.98
+100682,2026-11-24,997,london ,Grocery,completed,62.06
+100683,2026-11-20,8270, Leeds,Bakery,cancelled,24.44
+100684,2026-11-22,42833,Birmingham,Bakery,completed,38.18
+100685,2026-11-28,36146,London,Bakery,completed,24.58
+100686,2026-11-23,18205,Manchester,Bakery,completed,4.36
+100687,2026-11-21,11029,london ,Grocery,cancelled,21.21
+100688,2026-11-28,12907,Glasgow,Drinks,cancelled,13.61
+100689,2026-11-27,44004,Leeds,Household,completed,29.90
+100690,20/11/2026,25511,Manchester,Drinks,cancelled,42.76
+100691,2026-11-24,20097,Birmingham,Household,refunded,23.03
+100692,2026-11-21,29839,London,Household,cancelled,4.96
+100693,2026-11-22,27167,Bristol,Household,cancelled,16.91
+100694,2026-11-23,4498, Leeds,Frozen,cancelled,11.31
+100695,2026-11-21,39161,Bristol,Household,refunded,95.93
+100696,2026-11-22,33765,Bristol,Grocery,cancelled,66.45
+100697,2026-11-23,15592, Leeds,Bakery,refunded,16.72
+100698,2026-11-25,9683,Glasgow,Drinks,completed,24.79
+100699,2026-11-24,16212,Leeds,Grocery,completed,65.98
+100700,2026-11-26,5623,london ,Drinks,refunded,18.47
+100701,2026-11-22,33738,Leeds,Frozen,completed,42.84
+100702,2026-11-23,20586,London,Bakery,cancelled,72.79
+100703,2026-11-26,8006,Manchester,Bakery,completed,26.14
+100704,20/11/2026,35895,Glasgow,Grocery,completed,40.68
+100705,2026-11-24,16565, Leeds,Drinks,completed,2.53
+100706,2026-11-23,11018,Birmingham,Household,completed,29.36
+100707,2026-11-20,36591,london ,Frozen,cancelled,36.05
+100708,2026-11-24,4993,London,Grocery,completed,34.58
+100709,2026-11-28,29135,london ,Bakery,refunded,40.50
+100710,2026-11-23,16726,London,Grocery,completed,33.81
+100711,2026-11-23,35018,London,Drinks,cancelled,21.84
+100712,2026-11-25,1811,London,Bakery,completed,71.15
+100713,2026-11-21,22817, Leeds,Grocery,refunded,11.99
+100714,2026-11-25,40072,Leeds,Bakery,cancelled,20.82
+100715,2026-11-28,42448,Leeds,Drinks,cancelled,38.93
+100716,2026-11-26,33192, Leeds,Frozen,completed,41.86
+100717,2026-11-24,7463,london ,Drinks,refunded,13.79
+100718,22/11/2026,2004,Manchester,Household,completed,36.34
+100719,2026-11-20,35484, Leeds,Frozen,refunded,62.76
+100720,2026-11-26,7216, Leeds,Bakery,completed,5.29
+100721,27/11/2026,41751,Bristol,Frozen,completed,38.00
+100722,2026-11-27,22970,London,Grocery,refunded,25.09
+100723,2026-11-27,11601, Leeds,Household,refunded,22.69
+100724,2026-11-22,21126,Birmingham,Grocery,completed,44.62
+100725,2026-11-25,29328,London,Household,refunded,30.74
+100726,2026-11-28,,Birmingham,Frozen,cancelled,27.77
+100727,2026-11-27,47024,Leeds,Bakery,completed,38.15
+100728,2026-11-25,26649,Glasgow,Grocery,completed,65.49
+100729,2026-11-24,24309,Glasgow,Grocery,refunded,23.87
+100730,2026-11-26,10487, Leeds,Drinks,cancelled,57.30
+100731,2026-11-24,27390, Leeds,Grocery,cancelled,28.52
+100732,2026-11-23,47968,Glasgow,Household,completed,12.90
+100733,2026-11-24,49852,Glasgow,Drinks,cancelled,33.36
+100734,2026-11-25,3963,Birmingham,Frozen,refunded,25.33
+100735,2026-11-24,35665,London,Drinks,completed,51.73
+100736,2026-11-28,11256,Glasgow,Drinks,completed,14.83
+100737,2026-11-24,15494,Leeds,Drinks,refunded,27.85
+100738,2026-11-27,18628,Manchester,Drinks,cancelled,37.42
+100739,22/11/2026,43744,London,Frozen,completed,3.74
+100740,2026-11-24,27572,london ,Grocery,cancelled,22.51
+100741,2026-11-28,32489,Manchester,Grocery,completed,1.21
+100742,2026-11-22,33634,Manchester,Household,completed,55.03
+100743,2026-11-28,25139, Leeds,Grocery,cancelled,21.48
+100744,2026-11-27,23176,Bristol,Drinks,completed,15.41
+100745,2026-11-25,20611,London,Household,refunded,8.15
+100746,2026-11-21,9547,Manchester,Bakery,completed,21.09
+100747,2026-11-23,15317,london ,Household,completed,27.36
+100748,2026-11-27,23784,Bristol,Bakery,cancelled,37.07
+100749,2026-11-21,21995,Glasgow,Household,refunded,31.20
+100750,2026-11-20,25683,Birmingham,Bakery,cancelled,5.07
+100751,2026-11-26,38726,london ,Frozen,completed,52.05
+100752,2026-11-25,28511,London,Frozen,completed,12.42
+100753,21/11/2026,43376,Glasgow,Household,refunded,39.92
+100754,2026-11-22,17440,Birmingham,Frozen,completed,17.42
+100755,2026-11-28,17931,Leeds,Drinks,completed,33.93
+100756,2026-11-25,17839, Leeds,Household,completed,30.86
+100757,2026-11-25,222,Leeds,Drinks,cancelled,17.99
+100758,2026-11-25,26599,Birmingham,Drinks,completed,37.78
+100759,2026-11-20,3961,Manchester,Bakery,completed,41.42
+100760,2026-11-28,10436,Leeds,Bakery,refunded,28.88
+100761,2026-11-27,20174, Leeds,Frozen,refunded,15.46
+100762,2026-11-24,5206,Leeds,Bakery,refunded,19.37
+100763,2026-11-28,14120,Birmingham,Drinks,refunded,61.20
+100764,2026-11-27,48618,Manchester,Bakery,completed,25.61
+100765,2026-11-25,3964, Leeds,Bakery,cancelled,33.19
+100766,23/11/2026,,london ,Drinks,completed,105.89
+100767,2026-11-25,11082,London,Bakery,completed,12.34
+100768,2026-11-21,12325,London,Drinks,cancelled,36.30
+100769,2026-11-23,45715,Birmingham,Bakery,completed,unknown
+100770,2026-11-22,20008,Leeds,Household,completed,66.79
+100771,2026-11-28,23276,Bristol,Household,refunded,11.33
+100772,2026-11-28,40916,Glasgow,Frozen,refunded,7.70
+100773,2026-11-21,37668,Birmingham,Drinks,completed,49.93
+100774,2026-11-25,30974,Bristol,Drinks,completed,20.41
+100775,2026-11-26,13502, Leeds,Bakery,cancelled,31.30
+100776,2026-11-24,10284, Leeds,Drinks,refunded,18.70
+100777,2026-11-24,612,Leeds,Drinks,completed,22.23
+100778,2026-11-24,1966,Glasgow,Drinks,cancelled,23.13
+100779,2026-11-24,7679,London,Household,refunded,160.96
+100780,2026-11-23,6367,london ,Grocery,completed,41.89
+100781,2026-11-24,28075,Leeds,Household,completed,38.91
+100782,2026-11-20,22710, Leeds,Bakery,cancelled,11.99
+100783,2026-11-25,48149,Bristol,Frozen,completed,42.67
+100784,2026-11-21,42481,Glasgow,Bakery,cancelled,33.67
+100785,2026-11-25,32328,london ,Frozen,completed,33.75
+100786,24/11/2026,21139,London,Grocery,refunded,12.92
+100787,2026-11-24,31361,Leeds,Frozen,completed,55.69
+100788,2026-11-22,9171, Leeds,Bakery,completed,8.54
+100789,2026-11-26,32547, Leeds,Bakery,completed,41.21
+100790,2026-11-26,43754,Manchester,Frozen,completed,7.64
+100791,2026-11-26,28673,Glasgow,Household,completed,64.33
+100792,2026-11-28,6769,Manchester,Bakery,completed,23.83
+100793,2026-11-25,25276,Glasgow,Household,refunded,47.67
+100794,2026-11-28,2530,Leeds,Bakery,cancelled,27.07
+100795,2026-11-22,7289,london ,Bakery,completed,17.89
+100796,2026-11-20,12527,Glasgow,Frozen,completed,9.36
+100797,2026-11-27,1664,London,Frozen,completed,25.62
+100798,2026-11-27,41026,Manchester,Bakery,completed,32.39
+100799,2026-11-20,49235,Manchester,Grocery,refunded,14.66
+100800,2026-11-22,18033,Birmingham,Drinks,completed,0.56
+100801,2026-11-22,33408,Bristol,Drinks,refunded,22.59
+100802,2026-11-26,8618,Leeds,Frozen,completed,5.57
+100803,2026-11-25,39134,Leeds,Grocery,cancelled,unknown
+100804,2026-11-21,17432,Glasgow,Bakery,completed,13.77
+100805,2026-11-28,47231,Manchester,Frozen,completed,16.49
+100806,2026-11-25,19826,Leeds,Bakery,refunded,unknown
+100807,2026-11-20,37706,london ,Frozen,completed,8.11
+100808,2026-11-21,14359,London,Drinks,completed,56.07
+100809,2026-11-28,40891, Leeds,Grocery,cancelled,32.72
+100810,2026-11-28,6931,Glasgow,Frozen,refunded,48.38
+100811,2026-11-24,2423,London,Bakery,cancelled,39.96
+100812,2026-11-23,37287,Leeds,Bakery,cancelled,48.42
+100813,2026-11-28,43160, Leeds,Frozen,completed,58.53
+100814,2026-11-23,41221,Birmingham,Bakery,refunded,4.43
+100815,2026-11-24,19627,Glasgow,Grocery,completed,17.60
+100816,2026-11-22,38572,London,Frozen,completed,18.19
+100817,2026-11-22,5950, Leeds,Household,completed,34.32
+100818,2026-11-20,13071,Bristol,Frozen,completed,46.31
+100819,2026-11-23,20245,Manchester,Household,cancelled,28.94
+100820,2026-11-23,23483,london ,Grocery,cancelled,8.62
+100821,2026-11-21,32279,Manchester,Bakery,completed,23.16
+100822,2026-11-23,44530,Glasgow,Grocery,refunded,9.96
+100823,2026-11-27,36417,London,Bakery,completed,21.52
+100824,2026-11-26,, Leeds,Frozen,completed,20.85
+100825,2026-11-26,26670,Manchester,Drinks,refunded,24.98
+100826,2026-11-27,9764,london ,Household,completed,42.20
+100827,2026-11-27,8903,Bristol,Household,completed,25.29
+100828,2026-11-28,,Manchester,Household,completed,14.29
+100829,2026-11-23,48731,London,Household,cancelled,5.62
+100830,2026-11-26,44747,Manchester,Bakery,cancelled,13.78
+100831,2026-11-23,23311,Manchester,Household,cancelled,8.93
+100832,2026-11-21,31736,London,Drinks,completed,7.04
+100833,2026-11-27,38587,london ,Household,completed,7.41
+100834,2026-11-22,39204,Leeds,Grocery,completed,12.64
+100835,2026-11-26,49262,Birmingham,Household,refunded,60.39
+100836,2026-11-23,41322,Leeds,Drinks,refunded,16.49
+100837,2026-11-25,27636,london ,Drinks,completed,18.23
+100838,2026-11-20,27567,Glasgow,Bakery,refunded,8.97
+100839,2026-11-25,5476,Manchester,Drinks,completed,9.98
+100840,2026-11-27,11166,London,Grocery,refunded,44.36
+100841,2026-11-20,22287,Leeds,Drinks,refunded,43.40
+100842,2026-11-23,26345,Birmingham,Bakery,cancelled,57.88
+100843,2026-11-25,7763,Glasgow,Household,completed,28.60
+100844,2026-11-21,27504, Leeds,Grocery,completed,17.29
+100845,2026-11-28,35948,Manchester,Frozen,completed,33.67
+100846,2026-11-21,10669,Birmingham,Frozen,completed,31.82
+100847,2026-11-25,36763,Leeds,Bakery,cancelled,19.21
+100848,2026-11-20,29824,Birmingham,Grocery,completed,20.83
+100849,2026-11-21,24724,Bristol,Grocery,completed,35.03
+100850,2026-11-23,26859,Glasgow,Household,cancelled,22.72
+100851,2026-11-28,21419,Manchester,Drinks,completed,19.35
+100852,2026-11-23,35859,london ,Drinks,completed,32.14
+100853,2026-11-27,33951,London,Frozen,completed,23.38
+100854,2026-11-22,38053,london ,Household,completed,14.87
+100855,2026-11-28,34666, Leeds,Bakery,cancelled,18.19
+100856,22/11/2026,34504,london ,Drinks,cancelled,4.02
+100857,2026-11-26,10061,Leeds,Drinks,refunded,11.71
+100858,2026-11-25,20756,Glasgow,Frozen,cancelled,68.36
+100859,2026-11-21,18931,Birmingham,Bakery,completed,9.22
+100860,2026-11-21,30402,Manchester,Grocery,completed,8.77
+100861,2026-11-26,14032,Bristol,Grocery,completed,39.01
+100862,2026-11-20,33377,Birmingham,Bakery,refunded,25.18
+100863,2026-11-22,29408, Leeds,Bakery,refunded,19.70
+100864,2026-11-23,49067,Manchester,Bakery,cancelled,10.70
+100865,2026-11-20,34253, Leeds,Bakery,completed,14.03
+100866,2026-11-22,1284,London,Drinks,completed,28.71
+100867,2026-11-23,44114,london ,Frozen,completed,10.35
+100868,2026-11-21,27198,Glasgow,Grocery,completed,36.48
+100869,2026-11-26,13487,Leeds,Grocery,refunded,21.27
+100870,2026-11-26,37611, Leeds,Frozen,completed,8.30
+100871,2026-11-23,30479,Birmingham,Drinks,completed,5.57
+100872,2026-11-24,25618, Leeds,Bakery,completed,18.22
+100873,2026-11-23,42181,Bristol,Grocery,refunded,59.85
+100874,2026-11-24,24491,Leeds,Bakery,cancelled,15.99
+100875,2026-11-21,24813,Leeds,Bakery,completed,25.17
+100876,2026-11-23,32338,Bristol,Bakery,completed,34.28
+100877,2026-11-26,,Leeds,Frozen,cancelled,54.83
+100878,2026-11-23,3304,London,Frozen,completed,21.53
+100879,22/11/2026,26012,Manchester,Bakery,completed,13.72
+100880,2026-11-21,12450,Bristol,Bakery,completed,22.83
+100881,2026-11-25,8520,Bristol,Frozen,cancelled,36.04
+100882,2026-11-25,33434,london ,Household,completed,26.37
+100883,2026-11-25,1705,London,Grocery,refunded,31.27
+100884,2026-11-23,6234,Birmingham,Grocery,cancelled,25.64
+100885,2026-11-27,37270,London,Grocery,cancelled,11.65
+100886,2026-11-22,8258, Leeds,Frozen,refunded,29.01
+100887,2026-11-27,49644,Leeds,Bakery,completed,72.07
+100888,2026-11-22,49755, Leeds,Household,cancelled,53.34
+100889,2026-11-21,28313,Bristol,Grocery,completed,43.58
+100890,2026-11-24,49068,Bristol,Household,completed,6.38
+100891,2026-11-25,21428, Leeds,Household,completed,40.77
+100892,2026-11-22,7713,Manchester,Frozen,completed,6.23
+100893,2026-11-20,2996,Birmingham,Household,completed,7.61
+100894,2026-11-22,1589,Glasgow,Frozen,completed,40.48
+100895,2026-11-25,27010,Bristol,Grocery,refunded,12.48
+100896,2026-11-25,7099,Leeds,Household,refunded,32.76
+100897,2026-11-23,16007,london ,Drinks,completed,5.48
+100898,2026-11-27,19675,Glasgow,Household,completed,31.40
+100899,2026-11-28,24363,Bristol,Drinks,completed,7.37
+100900,2026-11-25,30540,London,Grocery,cancelled,46.02
+100901,2026-11-21,24564,Manchester,Drinks,cancelled,15.71
+100902,2026-11-21,9348,London,Grocery,refunded,57.96
+100903,2026-11-22,48822,london ,Frozen,completed,17.51
+100904,2026-11-27,30020,Bristol,Grocery,completed,28.24
+100905,2026-11-23,33832,London,Drinks,completed,67.60
+100906,2026-11-23,30098,London,Drinks,completed,53.11
+100907,2026-11-27,29458,Glasgow,Grocery,completed,24.28
+100908,2026-11-21,43553,Manchester,Drinks,completed,60.00
+100909,2026-11-23,26782, Leeds,Drinks,completed,37.44
+100910,2026-11-27,25190,Leeds,Household,refunded,27.91
+100911,2026-11-28,48052,Manchester,Household,cancelled,24.74
+100912,2026-11-27,19298,Glasgow,Grocery,completed,6.83
+100913,2026-11-27,33807,london ,Drinks,completed,52.85
+100914,2026-11-25,12848,Manchester,Drinks,refunded,28.69
+100915,2026-11-21,11692, Leeds,Frozen,completed,46.55
+100916,2026-11-20,16051,london ,Bakery,refunded,28.80
+100917,2026-11-24,1461,london ,Bakery,cancelled,32.07
+100918,2026-11-24,16063,Glasgow,Grocery,completed,8.86
+100919,2026-11-22,36215, Leeds,Grocery,refunded,130.79
+100920,2026-11-20,13862,London,Grocery,completed,26.21
+100921,2026-11-22,43919,London,Drinks,refunded,9.84
+100922,2026-11-23,39459,Leeds,Drinks,completed,77.09
+100923,2026-11-26,42784,Bristol,Grocery,completed,36.99
+100924,2026-11-20,3262,london ,Frozen,completed,22.67
+100925,2026-11-27,6512, Leeds,Household,completed,16.97
+100926,2026-11-27,9657, Leeds,Household,cancelled,unknown
+100927,2026-11-28,28397,Birmingham,Frozen,refunded,56.46
+100928,2026-11-22,28432,Birmingham,Grocery,completed,29.44
+100929,2026-11-28,42849,Bristol,Frozen,completed,unknown
+100930,2026-11-25,28295,London,Frozen,refunded,50.97
+100931,2026-11-25,21172,london ,Grocery,completed,100.79
+100932,2026-11-21,17316,Manchester,Grocery,cancelled,1.27
+100933,2026-11-27,24750,london ,Household,completed,15.22
+100934,2026-11-25,21048,london ,Household,completed,33.79
+100935,2026-11-25,34724,Bristol,Bakery,refunded,14.88
+100936,2026-11-23,659,london ,Frozen,completed,5.59
+100937,2026-11-26,6988,Birmingham,Bakery,refunded,27.12
+100938,2026-11-24,37178,Leeds,Frozen,completed,7.06
+100939,2026-11-27,30343,Leeds,Grocery,cancelled,27.93
+100940,2026-11-27,49072,Bristol,Drinks,completed,37.56
+100941,2026-11-21,35380,Leeds,Bakery,completed,9.93
+100942,2026-11-27,33390,Manchester,Household,refunded,30.43
+100943,2026-11-21,40182,Manchester,Frozen,completed,33.26
+100944,2026-11-25,32339,Birmingham,Household,completed,17.15
+100945,2026-11-24,47415,Birmingham,Drinks,completed,10.24
+100946,2026-11-23,39581,Leeds,Household,cancelled,27.26
+100947,2026-11-21,16610,London,Bakery,cancelled,17.80
+100948,2026-11-26,13110, Leeds,Drinks,completed,14.08
+100949,2026-11-26,15410, Leeds,Frozen,completed,11.79
+100950,2026-11-24,1408,Bristol,Bakery,refunded,unknown
+100951,2026-11-26,2928,london ,Bakery,completed,60.13
+100952,22/11/2026,,Leeds,Household,completed,18.83
+100953,2026-11-25,15660,Leeds,Drinks,refunded,13.68
+100954,2026-11-26,9429, Leeds,Household,refunded,14.82
+100955,2026-11-28,34872,Birmingham,Bakery,cancelled,unknown
+100956,20/11/2026,28049,Manchester,Frozen,completed,26.10
+100957,2026-11-25,7805,Birmingham,Bakery,refunded,50.58
+100958,2026-11-20,18049, Leeds,Frozen,completed,18.92
+100959,2026-11-24,,London,Bakery,completed,10.94
+100960,2026-11-24,12064,Leeds,Frozen,completed,66.77
+100961,2026-11-23,32157, Leeds,Grocery,completed,17.62
+100962,2026-11-22,5095, Leeds,Drinks,cancelled,5.35
+100963,2026-11-21,38084,Bristol,Bakery,completed,25.42
+100964,2026-11-27,42238,Leeds,Frozen,completed,46.58
+100965,2026-11-24,6751,Glasgow,Grocery,refunded,20.78
+100966,2026-11-23,10214,Manchester,Bakery,completed,17.83
+100967,2026-11-20,39544,Bristol,Frozen,refunded,41.44
+100968,2026-11-21,44170,Bristol,Frozen,cancelled,8.68
+100969,2026-11-26,7428,London,Household,cancelled,19.10
+100970,2026-11-26,2293,Bristol,Drinks,refunded,21.36
+100971,2026-11-22,32225,Glasgow,Grocery,completed,49.86
+100972,2026-11-23,42686,Leeds,Drinks,completed,22.37
+100973,2026-11-26,43514,Birmingham,Grocery,cancelled,7.37
+100974,2026-11-21,24991, Leeds,Frozen,completed,26.42
+100975,2026-11-26,40940,Manchester,Frozen,completed,33.42
+100976,2026-11-22,20247,Bristol,Frozen,completed,9.39
+100977,2026-11-25,13501,London,Drinks,refunded,59.81
+100978,2026-11-22,14262,London,Drinks,completed,18.99
+100979,2026-11-21,47305,Birmingham,Household,completed,12.37
+100980,2026-11-23,12903,Manchester,Household,completed,15.90
+100981,2026-11-28,32958,Birmingham,Frozen,completed,unknown
+100982,2026-11-25,8484,Manchester,Drinks,cancelled,16.75
+100983,2026-11-24,25257,Leeds,Drinks,completed,44.94
+100984,2026-11-25,35951,Leeds,Bakery,cancelled,unknown
+100985,2026-11-28,44530,Birmingham,Bakery,completed,8.91
+100986,2026-11-28,33640,Bristol,Drinks,cancelled,14.60
+100987,21/11/2026,23509,Glasgow,Frozen,completed,11.00
+100988,2026-11-25,22002,Birmingham,Drinks,completed,45.38
+100989,2026-11-23,41948,London,Frozen,completed,16.41
+100990,2026-11-28,11315,Birmingham,Household,completed,34.98
+100991,2026-11-27,46220,london ,Drinks,completed,60.32
+100992,2026-11-27,20091,Bristol,Grocery,completed,23.87
+100993,25/11/2026,11180,London,Bakery,completed,39.92
+100994,2026-11-21,2680,Birmingham,Drinks,completed,2.56
+100995,2026-11-26,32897,Bristol,Frozen,refunded,36.16
+100996,2026-11-23,27650,Leeds,Drinks,cancelled,16.40
+100997,2026-11-25,15980,Leeds,Household,completed,8.31
+100998,2026-11-28,27291, Leeds,Household,completed,78.28
+100999,2026-11-22,21823,Leeds,Bakery,completed,22.21
+101000,2026-11-22,34115,Birmingham,Household,cancelled,26.87
+100011,2026-11-25,1017,Bristol,Drinks,cancelled,6.99

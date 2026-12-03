@@ -1,0 +1,45 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: britmart
+      POSTGRES_PASSWORD: britmart
+      POSTGRES_DB: britmart
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./db:/docker-entrypoint-initdb.d
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h localhost -U britmart"]
+      interval: 3s
+      retries: 20
+
+  minio:
+    image: cgr.dev/chainguard/minio
+    command: server /data --console-address ":9001"
+    environment:
+      MINIO_ROOT_USER: britmart
+      MINIO_ROOT_PASSWORD: britmart123
+    ports:
+      - "9000:9000"
+      - "9001:9001"
+    volumes:
+      - miniodata:/data
+
+  etl:
+    build: .
+    environment:
+      DATABASE_URL: postgresql://britmart:britmart@db:5432/britmart
+      S3_ENDPOINT: minio:9000
+      S3_ACCESS_KEY: britmart
+      S3_SECRET_KEY: britmart123
+    depends_on:
+      db:
+        condition: service_healthy
+      minio:
+        condition: service_started
+
+volumes:
+  pgdata:
+  miniodata:
