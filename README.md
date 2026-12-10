@@ -6,6 +6,7 @@
 - ⚙️ Section 1A - DAG folder, .airflowignore, airflow.cfg
 - 🐳 Section 2A - Spark in Docker
 - ⚡ Section 2B - Spark Foundations Q&A
+- 🗂️ Section 3A - Organising 01_notebooks and links
 
 ---
 
@@ -297,5 +298,129 @@ It mostly comes down to a handful. Most come from `pyspark.sql.functions`:
 | Renaming | `withColumnRenamed` |
 
 Most of these follow the same pattern: write `withColumn` and put the fix inside it. Anything you can clean in SQL, you can also do through `spark.sql`.
+
+</details>
+
+
+---
+
+# 🗂️ Section 3 - Notebook organisation
+
+<details>
+<summary><b>🗂️ Section 3A - Organising 01_notebooks and links</b></summary>
+
+> How `01_notebooks` is laid out, how the links to project notebooks work,
+> and how to move things around without breaking them.
+
+## The layout
+
+`01_notebooks` is split into topic folders, in course order:
+
+```
+01_notebooks/
+├── 01_pre-work
+├── 02_python_basics
+├── 03_pandas
+├── 04_sql_basics
+├── 05_pipeline_design
+├── 06_airflow
+├── 07_dbt
+├── 08_big_data_and_distributed_processing
+├── 09_sharing_environments_deployment
+└── 10_spark
+```
+
+**Q: Why are some notebooks links and not real files?**
+Labs with several files (data, DAGs, a repo) live in their own project folder, e.g. `26.11.26_Day_2_LAB_git_lab/` or `airflow/dags/...`. The notebook stays there with its files, and `01_notebooks` has a **link** to it, so every lab can be found in one place.
+
+**Q: How can I tell which ones are links?**
+VS Code shows a ↪ arrow next to them. In the terminal:
+
+```bash
+find 01_notebooks -type l -printf '%p  ->  %l\n'
+```
+
+It lists each link and the file it points to.
+
+## Types of link
+
+**Q: What's the difference between a symlink and a hard link?**
+- **Symlink** (`ln -s`): a small pointer file that stores the *path* to the real notebook. Shows the ↪ arrow. Breaks if the path stops being right.
+- **Hard link** (`ln`): a second name for the same file. No arrow, survives moves, but a program that saves by replacing the file (e.g. Jupyter in the browser, or Git) quietly splits it into two separate files.
+
+I use **symlinks**.
+
+**Q: What's the difference between absolute and relative symlinks?**
+- **Absolute:** stores the full path, e.g. `/home/dominicbrookes/data_course/spark_lab/...`. Survives moving the link, but only works on this laptop at this exact path. Breaks on GitHub, on another machine, or if `data_course` is renamed.
+- **Relative:** stores the path from where the link sits, e.g. `../../spark_lab/...`. Works on GitHub, other machines and after renaming `data_course`, but breaks if the link is moved to a folder at a different depth.
+
+**Q: Which do I keep them as?**
+**Relative**, because `data_course` is on GitHub. I only switch to absolute while I'm restructuring.
+
+| | Absolute | Relative |
+|---|---|---|
+| Survives moving the **link** | ✅ | ❌ |
+| Works on GitHub / another machine | ❌ | ✅ |
+| Survives renaming or moving `data_course` | ❌ | ✅ |
+| Survives moving the **original notebook** | ❌ | ❌ |
+
+## Restructuring safely
+
+**Q: How do I move links into different folders without breaking them?**
+Three steps: make them absolute, move them, make them relative again.
+
+1. **Make every link absolute** (while they all still work):
+```bash
+cd ~/data_course
+find 01_notebooks -type l | while read -r link; do
+  ln -sfn "$(readlink -f "$link")" "$link"
+done
+```
+
+2. **Move things** into whatever folders I want.
+
+3. **Make every link relative again** (`-r` works out the right `../../` for each one):
+```bash
+find 01_notebooks -type l | while read -r link; do
+  ln -sfr "$(readlink -f "$link")" "$link"
+done
+```
+
+**Q: Can't I just move them and relink afterwards?**
+Yes, but once a relative link has been moved it can't work out its own target any more, so each one has to be relinked by hand with its full path. Converting first does all of them in one go.
+
+**Q: How do I check nothing is broken?**
+```bash
+find 01_notebooks -xtype l
+```
+No output means no broken links.
+
+**Q: What does `git status` show after a restructure?**
+`D 01_notebooks/...` lines for the old locations. They aren't lost files. After `git add -A`, Git records them as moves.
+
+## Adding a new link
+
+**Q: How do I link a new project notebook into `01_notebooks`?**
+From `data_course`, with `-r` so it's relative straight away:
+
+```bash
+cd ~/data_course
+ln -sr <project_folder>/<notebook>.ipynb 01_notebooks/<topic_folder>/
+```
+
+**Q: Can I run a linked notebook from `01_notebooks`?**
+Notebooks with no outside files (e.g. the SQL labs, which build their database in memory) run fine from anywhere. Notebooks that read files with relative paths (e.g. M1.01 reads `data/orders.json`) should be **opened from their project folder** to run, because the notebook runs from the folder it was opened from.
+
+## Repos inside `data_course`
+
+**Q: The git lab has its own repos inside `data_course`. Is that a repo inside a repo?**
+On disk, yes. In Git, no, because both are in `data_course`'s `.gitignore`:
+
+```
+26.11.26_Day_2_LAB_git_lab/sales_report/
+26.11.26_Day_2_LAB_git_lab/sales_report_copy/
+```
+
+`data_course`'s Git ignores them completely, so there's no nesting. `sales_report` is its own repo on GitHub. Git commands use the nearest `.git` folder above where I am, so I check which folder the terminal is in before committing.
 
 </details>
