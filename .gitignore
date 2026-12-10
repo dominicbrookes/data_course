@@ -15,3 +15,8 @@ profiles.yml
 target/
 logs/
 dbt_packages/
+
+# Jupyter
+.ipynb_checkpoints/
+26.11.26_Day_2_LAB_git_lab/sales_report/
+26.11.26_Day_2_LAB_git_lab/sales_report_copy/
