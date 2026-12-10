@@ -3,10 +3,89 @@
 > Click a section title to open or close it.
 
 ## Contents
+- 🗂️ Lab Index
 - ⚙️ Section 1A - DAG folder, .airflowignore, airflow.cfg
 - 🐳 Section 2A - Spark in Docker
 - ⚡ Section 2B - Spark Foundations Q&A
 - 🗂️ Section 3A - Organising 01_notebooks and links
+
+
+---
+
+# 🗂️ Lab Index
+
+<details>
+<summary><b>🗂️ Lab Index - every lab, grouped like 01_notebooks</b></summary>
+
+> Same folders and order as `01_notebooks`. Click a name to open the notebook.
+> ↪ = symlinked in `01_notebooks`; the link goes straight to the real notebook in its project folder,
+> because GitHub's website shows symlinks as a path instead of opening them.
+> When I add a new lab, I add a line here too.
+
+**00_missing_logic**
+
+- [Missing Logic notes](<01_notebooks/00_missing_logic/Missing_Logic.md>)
+
+**01_pre-work**
+
+- [26.08.01_LAB_M1.01_Data_Processing_and_Cleaning](<26.08.01_LAB_Data_Processing_and_Cleaning/26.08.01_LAB_M1.01_Data_Processing_and_Cleaning.ipynb>) ↪
+- [26.08.08_LAB_M2.01_Basic_SQL_Queries](<01_notebooks/01_pre-work/26.08.08_LAB_M2.01_Basic_SQL_Queries.ipynb>)
+- [26.08.08_LAB_M2.02_SQL_Joins_and_Aggregation](<01_notebooks/01_pre-work/26.08.08_LAB_M2.02_SQL_Joins_and_Aggregation.ipynb>)
+- [26.08.09_LAB_M2.03_Advanced_SQL_Techniques](<01_notebooks/01_pre-work/26.08.09_LAB_M2.03_Advanced_SQL_Techniques.ipynb>)
+
+**02_python_basics**
+
+- [26.09.24_Day_2_LAB_Python_Basics](<01_notebooks/02_python_basics/26.09.24_Day_2_LAB_Python_Basics.ipynb>)
+- [26.09.26_Day_3_LAB_Python_Control_Flow_and_Data_Structures](<01_notebooks/02_python_basics/26.09.26_Day_3_LAB_Python_Control_Flow_and_Data_Structures.ipynb>)
+- [26.10.01_Day_2_LAB_Python_Functions_and_NumPy](<01_notebooks/02_python_basics/26.10.01_Day_2_LAB_Python_Functions_and_NumPy.ipynb>)
+
+**03_pandas**
+
+- [26.10.03_Day_3_LAB_Pandas_for_Data_Handling](<01_notebooks/03_pandas/26.10.03_Day_3_LAB_Pandas_for_Data_Handling.ipynb>)
+- [26.10.10_Day_3_LAB_Pandas](<01_notebooks/03_pandas/26.10.10_Day_3_LAB_Pandas.ipynb>)
+- [26.11.05_Day_2_LAB_BrightCart_Daily_Sales_Pipeline_Build](<01_notebooks/03_pandas/26.11.05_Day_2_LAB_BrightCart_Daily_Sales_Pipeline_Build.ipynb>)
+
+**04_sql_basics**
+
+- [26.10.08_Day_2_LAB_MySQL_Databases_CRUD_and_Querying](<01_notebooks/04_sql_basics/26.10.08_Day_2_LAB_MySQL_Databases_CRUD_and_Querying.ipynb>)
+- [26.10.24_Day_3_LAB_Query_Optimisation_Indexing_Storage_Performance_and_Data_Formats](<01_notebooks/04_sql_basics/26.10.24_Day_3_LAB_Query_Optimisation_Indexing_Storage_Performance_and_Data_Formats.ipynb>)
+
+**05_pipeline_design**
+
+- [26.10.13_Day_1_LAB_Data_Engineering_Fundamentals](<01_notebooks/05_pipeline_design/26.10.13_Day_1_LAB_Data_Engineering_Fundamentals.ipynb>)
+- [26.10.15_Day_2_LAB_Relational_and_NoSQL_Database_Fundamentals](<01_notebooks/05_pipeline_design/26.10.15_Day_2_LAB_Relational_and_NoSQL_Database_Fundamentals.ipynb>)
+- [26.10.20_Day_1_LAB_Schema_Design_Normalisation_and_Denormalisation](<01_notebooks/05_pipeline_design/26.10.20_Day_1_LAB_Schema_Design_Normalisation_and_Denormalisation.ipynb>)
+- [26.10.22_Day_2_LAB_Data_Lake_Data_Warehouse_and_Lakehouse_Architecture](<01_notebooks/05_pipeline_design/26.10.22_Day_2_LAB_Data_Lake_Data_Warehouse_and_Lakehouse_Architecture.ipynb>)
+- [26.10.27_Day_1_LAB_ETL_ELT_and_Pipeline_Architecture](<01_notebooks/05_pipeline_design/26.10.27_Day_1_LAB_ETL_ELT_and_Pipeline_Architecture.ipynb>)
+- [26.11.28_Day_3_LAB_Data_Lake_Architecture_and_Analytical_File_Formats](<26.11.28_LAB_Data_Lake_Architecture_and_Analytical_File_Formats/01_Notebooks/26.11.28_Day_3_LAB_Data_Lake_Architecture_and_Analytical_File_Formats.ipynb>) ↪
+- [26.12.05_Day_3_LAB_Apache_Iceberg_and_Modern_Table_Formats](<01_notebooks/05_pipeline_design/26.12.05_Day_3_LAB_Apache_Iceberg_and_Modern_Table_Formats.ipynb>)
+
+**06_airflow**
+
+- [26.10.29_Day_2_LAB_Apache_Airflow_Foundations](<airflow/dags/26.10.29_LAB_Apache_Airflow_Foundation/26.10.29_Day_2_LAB_Apache_Airflow_Foundations.ipynb>) ↪
+- [26.11.03_Day_1_LAB_Airflow_Scheduling_Dependencies_and_Recovery](<airflow/dags/26.11.03_LAB_Airflow_Scheduling,_Dependencies_and_Recovery/26.11.03_Day_1_LAB_Airflow_Scheduling_Dependencies_and_Recovery.ipynb>) ↪
+- [26.11.10_Day_1_LAB_BrightCart_Airflow_Orchestration_and_Recovery](<01_notebooks/06_airflow/26.11.10_Day_1_LAB_BrightCart_Airflow_Orchestration_and_Recovery.ipynb>)
+- [26.11.17_Day_2_LAB_Airflow_and_dbt_End_to_End_Pipeline_Integration](<26.11.17_LAB_Airflow_and_dbt_End-to-End_Pipeline_Integration/01_notebooks/26.11.17_Day_2_LAB_Airflow_and_dbt_End_to_End_Pipeline_Integration.ipynb>) ↪
+
+**07_dbt**
+
+- [26.11.14_Day_3_LAB_dbt_Fundamentals_for_Transformations](<26.11.14_britmart_dbt/01_notebooks/26.11.14_Day_3_LAB_dbt_Fundamentals_for_Transformations.ipynb>) ↪
+
+**08_big_data_and_distributed_processing**
+
+- [26.11.19_Day_3_LAB_Introduction_to_Hadoop_and_Distributed_Storage](<01_notebooks/08_big_data_and_distributed_processing/26.11.19_Day_3_LAB_Introduction_to_Hadoop_and_Distributed_Storage.ipynb>)
+- [26.11.24_Day_1_LAB_YARN_MapReduce_and_the_Hadoop_Ecosystem_Bridge](<01_notebooks/08_big_data_and_distributed_processing/26.11.24_Day_1_LAB_YARN_MapReduce_and_the_Hadoop_Ecosystem_Bridge.ipynb>)
+
+**09_sharing_environments_deployment**
+
+- [26.11.26_Day_2_LAB_git_lab](<26.11.26_Day_2_LAB_git_lab/01_Notebooks/26.11.26_Day_2_LAB_git_lab.ipynb>) ↪
+- [26.12.01_Docker_Lab_BritMart](<26.12.01_britmart_docker_lab/26.12.01_Docker_Lab_BritMart.ipynb>) ↪
+
+**10_spark**
+
+- [26.12.10_Day_2_LAB_Apache_Spark_Foundations](<spark_lab/26.12.10_Day_2_LAB_Apache_Spark_Foundations.ipynb>) ↪
+
+</details>
 
 ---
 
