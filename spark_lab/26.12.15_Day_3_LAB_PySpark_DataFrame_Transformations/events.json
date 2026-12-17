@@ -1,0 +1,4 @@
+
+{"event_id":"E101","customer_id":1,"event_type":"view"}
+{"event_id":"E102","customer_id":2,"event_type":"checkout"}
+{"event_id":"E103","customer_id":1,"event_type":"purchase"}

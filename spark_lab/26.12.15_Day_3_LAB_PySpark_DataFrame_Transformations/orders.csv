@@ -1,0 +1,5 @@
+
+order_id,city,amount_gbp,status
+101,London,45.50,complete
+102,Manchester,18.00,cancelled
+103,Leeds,30.00,complete
