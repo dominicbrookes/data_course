@@ -81,9 +81,12 @@
 - [26.11.26_Day_2_LAB_git_lab](<26.11.26_Day_2_LAB_git_lab/01_Notebooks/26.11.26_Day_2_LAB_git_lab.ipynb>) ↪
 - [26.12.01_Docker_Lab_BritMart](<26.12.01_britmart_docker_lab/26.12.01_Docker_Lab_BritMart.ipynb>) ↪
 
-**10_spark**
+**10_spark_and_databricks**
 
 - [26.12.10_Day_2_LAB_Apache_Spark_Foundations](<spark_lab/26.12.10_Day_2_LAB_Apache_Spark_Foundations.ipynb>) ↪
+- [26.12.15_Day_3_LAB_PySpark_DataFrame_Transformations](<spark_lab/26.12.15_Day_3_LAB_PySpark_DataFrame_Transformations/26.12.15_Day_3_LAB_PySpark_DataFrame_Transformations.ipynb>) ↪
+- [26.12.17_Day_1_LAB_Databricks_Workspace_and_Lakehouse_Basics](<databricks/26.12.17_Day1_LAB_Databricks_Workspace_and_Lakehouse_Basics/26.12.17_Day_1_LAB_Databricks_Workspace_and_Lakehouse_Basics.ipynb>) ↪
+- [26.12.19_Day_2_LAB_Spark_Optimisation_and_Troubleshooting](<spark_lab/26.12.19_Day_2_LAB_Spark_Optimisation_and_Troubleshooting.ipynb>) ↪
 
 </details>
 
@@ -406,7 +409,7 @@ Most of these follow the same pattern: write `withColumn` and put the fix inside
 ├── 07_dbt
 ├── 08_big_data_and_distributed_processing
 ├── 09_sharing_environments_deployment
-└── 10_spark
+└── 10_spark_and_databricks
 ```
 
 **Q: Why are some notebooks links and not real files?**

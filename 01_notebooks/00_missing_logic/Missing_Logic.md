@@ -115,7 +115,7 @@ Virtual environments were never their own lab, but they sit **underneath** every
 | `07_dbt` | `dbt-core` and `dbt-duckdb` installed in the same venv; `dbt run` needs it active. |
 | `08_big_data_and_distributed_processing` | Hadoop / YARN labs were concept and Python labs on the venv kernel. |
 | `09_sharing_environments_deployment` | Where the venv idea grows up. Git shares code, but not the venv (it's gitignored). A `requirements.txt` from `pip freeze` shares the *package list*; Docker shares the *whole environment*. |
-| `10_spark` | Where the venv stops being enough: Spark needs Java, so it runs in a Docker container instead. |
+| `10_spark_and_databricks` | Where the venv stops being enough: Spark needs Java, so it runs in a Docker container instead. |
 
 **The thread through the build:**
 system Python → **virtual environment** (isolate packages) → **requirements.txt** (share the package list) → **Docker** (share the whole system) → **cloud platforms like Databricks** (environment managed for you).
