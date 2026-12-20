@@ -5,6 +5,7 @@
 
 ## Contents
 - 🐍 Section 1 - Virtual environments
+- 🧱 Section 2 - Databricks compute for my merchants pipelines (to do)
 
 ---
 
@@ -124,5 +125,56 @@ system Python → **virtual environment** (isolate packages) → **requirements.
 
 - [Python Virtual Environments: A Primer (Real Python)](https://realpython.com/python-virtual-environments-a-primer/)
 - [Virtual Environments (tiangolo)](https://tiangolo.com/guides/virtual-environments/)
+
+</details>
+
+---
+
+# 🧱 Section 2 - Databricks compute for my merchants pipelines (to do)
+
+<details>
+<summary><b>🧱 Section 2 - Databricks compute for my merchants pipelines (to do)</b></summary>
+
+## The reminder
+
+**Q: What do I need to figure out?**
+How to run my merchants pipelines on Databricks beyond Free Edition. Two options to look into:
+1. **Classic Databricks** (not free): a paid workspace where I set up and run my own compute (clusters).
+2. **The small SQL warehouse option** Barry mentioned.
+
+**Q: Why does this matter?**
+My labs so far run in Databricks Free Edition on **Serverless** compute (the "Serverless" button at the top of my notebooks). It's fine for learning, but I need to know what a real setup for the merchants pipelines would look like and what it would cost.
+
+## The two options
+
+**Q: What's the difference between them?**
+
+| | Classic compute (cluster) | SQL warehouse |
+|---|---|---|
+| Runs | Notebooks: Python, PySpark and SQL | SQL only |
+| Used for | Development and scheduled jobs | SQL queries, dashboards, BI tools |
+| Cost | Paid; charged while the cluster is running | Paid; charged while the warehouse is running |
+
+**Q: Which one fits the merchants pipelines?**
+To check:
+- If the pipelines need Python / PySpark (like the Bronze → Silver → Gold labs), they need cluster or job compute.
+- If they can be done entirely in SQL, a small SQL warehouse might be enough, and cheaper.
+
+## Things to find out
+
+- [ ] Ask Barry exactly what he meant by the small SQL warehouse option, and how he'd set it up.
+- [ ] Cost of each option: Databricks charges plus the cloud provider's charges.
+- [ ] Which cloud it would run on (AWS, Azure or Google Cloud).
+- [ ] Whether there's a free trial or free credits for the paid version.
+- [ ] Smallest warehouse or cluster size, and auto-stop settings, to keep costs down.
+- [ ] Whether my merchants pipelines can be written in SQL only.
+
+## Where it fits in my build (01–10)
+
+| Folder | How it's involved |
+|---|---|
+| `10_spark_and_databricks` | Free Edition and Serverless compute used for the labs. This section is the next step: choosing paid compute for a real pipeline. |
+
+**Status:** Not started (Dec 2026).
 
 </details>
